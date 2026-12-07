@@ -1,0 +1,5 @@
+Types of data analytics
+Descriptive
+Diagnostic
+Predictive
+Prescriptive
