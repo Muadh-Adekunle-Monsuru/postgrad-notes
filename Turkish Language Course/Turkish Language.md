@@ -1,4 +1,4 @@
-### 1. Personal Pronouns (Kişi Zamirleri)
+		## 1. Personal Pronouns (Kişi Zamirleri)
 
 _Tip: Turkish pronouns do not have gender. "O" can mean he, she, or it depending on the context._
 
@@ -84,8 +84,6 @@ _Tip: Turkish pronouns do not have gender. "O" can mean he, she, or it depending
 |**Senin ülkende kahvaltıda ne var?**|What is for breakfast in your country?|
 
 ### 3. Completing Your Sentence
-
-You started writing a sentence about breakfast in Nigeria. Here is how you can correctly format and complete it:
 
 **"Nijerya'da, ülkemde kahvaltıda..."**
 _(In Nigeria, in my country, for breakfast...)_
@@ -452,3 +450,194 @@ _Sözcük **f, s, t, k, ç, ş, h, p** (fıstıkçı şahap) sert ünsüzlerinde
 * **Nasılsınız?** — How are you? (Formal/Plural)
 * **Neredesiniz?** — Where are you? (Formal/Plural)
 * **Nerelisiniz?** — Where are you from? (Formal/Plural)
+
+
+## 1. Weather (Hava)
+
+| Turkish (Corrected) | English Translation |
+| --- | --- |
+| **Bugün hava nasıl?** | How is the weather today? |
+| **Bugün hava soğuk, yağmurlu, bulutlu.** | Today the weather is cold, rainy, cloudy. |
+| **Bugün hava güneşli mi?** | Is the weather sunny today? |
+| **Hayır, bugün hava güneşli değil.** | No, today the weather is not sunny. |
+| **Bugün hava kaç derece?** | What is the temperature today? |
+| **Bugün hava 5 derece.** | Today the weather is 5 degrees. |
+
+---
+
+## 2. Restaurant (Restoran)
+
+| Speaker | Turkish (Corrected) | English Translation |
+| --- | --- | --- |
+| **Garson:** | Hoş geldiniz, kaç kişisiniz? | Welcome, how many people are you? |
+| **Müşteri:** | Hoş bulduk. İki kişiyiz. | Glad to be here. We are two people. |
+| **Garson:** | Buyurun, bu masa boş. | Here you go, this table is empty. |
+| **Müşteri:** | Menü alabilir miyiz? | Can we get the menu? |
+| **Garson:** | Evet efendim, buyurun. | Yes sir/ma'am, here you go. |
+| **Müşteri:** | İki lahmacun ve iki ayran alabilir miyiz? | Can we get two lahmacun and two ayran? |
+| **Garson:** | Tabii efendim. Tatlı ister misiniz? | Of course sir/ma'am. Would you like dessert? |
+| **Müşteri:** | Hayır, teşekkürler. Tatlı istemiyorum. | No, thank you. I don't want dessert. |
+| **Müşteri:** | Ben bir künefe istiyorum. | I want one künefe. |
+| **Garson:** | Tabii efendim. | Of course sir/ma'am. |
+| **Müşteri:** | Bakar mısınız? | Excuse me! *(lit. Will you look?)* |
+| **Garson:** | Buyurun efendim. | Yes, sir/ma'am? |
+| **Müşteri:** | Çay var mı? | Is there tea? |
+| **Garson:** | Maalesef çay yok, bitti. Türk kahvesi var. | Unfortunately there is no tea, it ran out. There is Turkish coffee. |
+| **Müşteri:** | Tamam, 2 Türk kahvesi lütfen. | Okay, 2 Turkish coffees please. |
+| **Garson:** | Nasıl olsun? | How would you like it? *(sugar level)* |
+| **Müşteri:** | Sade olsun. | Plain, please. *(no sugar)* |
+| **Müşteri:** | Bakar mısınız? Hesabı alabilir miyiz? | Excuse me! Can we get the bill? |
+| **Garson:** | Nakit mi, kart mı? | Cash or card? |
+| **Müşteri:** | Kart. | Card. |
+| **Garson:** | Afiyet olsun. | Bon appétit! |
+| **Müşteri:** | Teşekkürler, iyi günler. | Thanks, have a good day. |
+
+---
+
+## 3. Homework: Restaurant Dialogue (Ödev: Restoran Diyaloğu)
+
+Here is a new dialogue you can use for your homework:
+
+| Speaker | Turkish | English Translation |
+| --- | --- | --- |
+| **Garson:** | Merhaba, hoş geldiniz! | Hello, welcome! |
+| **Müşteri:** | Hoş bulduk. Bir kişilik masa var mı? | Glad to be here. Is there a table for one? |
+| **Garson:** | Evet, pencere kenarındaki masa boş. Buyurun. | Yes, the table by the window is empty. Right this way. |
+| **Müşteri:** | Teşekkür ederim. Bugünün çorbası ne? | Thank you. What is today's soup? |
+| **Garson:** | Mercimek çorbası efendim. | Lentil soup, sir/ma'am. |
+| **Müşteri:** | Harika! Bir mercimek çorbası ve bir adana kebap lütfen. | Great! One lentil soup and one Adana kebab please. |
+| **Garson:** | İçecek ne alırsınız? | What drink would you like? |
+| **Müşteri:** | Sadece bir şişe su lütfen. | Just a bottle of water, please. |
+| **Garson:** | Hemen getiriyorum. | I'll bring it right away. |
+| ... | *(Yemek biter / Dinner finishes)* | ... |
+| **Müşteri:** | Bakar mısınız? Yemek çok lezzetliydi. | Excuse me! The food was very delicious. |
+| **Garson:** | Beğendiğinize sevindim efendim. | I'm glad you liked it, sir/ma'am. |
+| **Müşteri:** | Hesabı alabilir miyim? Nakit ödeyeceğim. | Can I get the bill? I will pay in cash. |
+| **Garson:** | Tabii ki, hemen getiriyorum. | Of course, I'll bring it right away. |
+
+## Şimdiki Zaman (Present Continuous Tense)
+
+### 1. Suffix Order & Formula
+
+**Verb** + **Negation (`-`)** + **Tense (`Şimdiki Zaman`)** + **Question (`?`)** + **Personal Suffix (`Kişi`)**
+
+  
+
+|**Verb**|**Negation (-)**|**Şimdiki Zaman**|**Question (?)**|**Kişi (Person)**|
+|---|---|---|---|---|
+|Root|`-mı`|`-yor`|`mu`|`-(y)um` _(ben)_|
+||`-mi`|`-ıyor`||`-sun` _(sen)_|
+||`-mu`|`-iyor`||`—` _(o)_|
+||`-mü`|`-uyor`||`-(y)uz` _(biz)_|
+|||`-üyor`||`-sunuz` _(siz)_|
+|||||`-(lar)` _(onlar)_|
+
+### 2. Examples (`okumak` – to read)
+
+|**Form**|**Turkish**|**Breakdown**|**English Translation**|
+|---|---|---|---|
+|**Positive (`+`)**|**Ben kitap okuyorum.**|`oku-yor-um`|I am reading a book.|
+|**Negative (`-`)**|**Ben kitap okumuyorum.**|`oku-mu-yor-um`|I am not reading a book.|
+|**Positive Question (`+?`)**|**Ben kitap okuyor muyum?**|`oku-yor mu-yum?`|Am I reading a book?|
+|**Negative Question (`-?`)**|**Ben kitap okumuyor muyum?**|`oku-mu-yor mu-yum?`|Am I not reading a book?|
+
+> **Note:** In question forms, the question particle **`mu`** is written separately from the verb, and the personal suffix attaches directly to **`mu`** (using **`y`** as a buffer letter for _ben_ and _biz_: `mu-yum`, `mu-yuz`).
+
+
+
+---
+## 1. Günlük Rutin (Daily Routine)
+
+**Bir günde ne yapıyorsun?** _(What do you do in a day?)_
+
+  
+
+|**Turkish (Corrected)**|**English Translation**|
+|---|---|
+|**Sabah saat 8'de kalkıyorum.**|I get up at 8 in the morning.|
+|**Duş alıyorum.**|I take a shower.|
+|**Türk kahvesi içiyorum.**|I drink Turkish coffee.|
+|**Kahvaltı ediyorum / yapıyorum.**|I have / make breakfast.|
+|**Saat 9'da evden çıkıyorum ve işe / okula gidiyorum.** _(Expansion)_|I leave home at 9 and go to work / school.|
+|**Öğlen yemek yiyorum ve biraz dinleniyorum.** _(Expansion)_|At noon, I eat lunch and rest a little.|
+|**Akşam eve dönüyorum, kitap okuyorum veya film izliyorum.** _(Expansion)_|In the evening, I return home, read a book, or watch a movie.|
+
+## 2. Sorular ve Cevaplar (Questions & Answers)
+
+|**Question (Turkish)**|**English**|**Sample Answers (Positive & Negative)**|
+|---|---|---|
+|**İngilizce konuşuyor musun?**|Do you speak English?|**Evet, İngilizce konuşuyorum.** _(Yes, I speak English.)_<br><br>  <br>  <br><br>**Hayır, İngilizce konuşmuyorum.** _(No, I don't speak English.)_|
+|**Yemek pişiriyor musun?**|Do you cook?|**Evet, sık sık yemek pişiriyorum.** _(Yes, I cook often.)_<br><br>  <br>  <br><br>**Hayır, yemek pişirmiyorum ama dışarıda yiyorum.** _(No, I don't cook, but I eat out.)_|
+|**Spor yapıyor musun?** _(Expansion)_|Do you do sports?|**Evet, hafta sonları spor yapıyorum.** _(Yes, I do sports on weekends.)_|
+
+## 3. "-ile / -(y)la" (With Someone)
+
+When attaching **"with"** (`-la` / `-le` after consonants, `-yla` / `-yle` after vowels) to people, follow vowel harmony:
+
+  
+
+|**Turkish (Corrected)**|**Breakdown**|**English Translation**|
+|---|---|---|
+|**Arkadaşlarımla buluşuyorum.**|`arkadaşlarım` + `-la`|I am meeting with my friends.|
+|**Annemle yemek yiyoruz.**|`annem` + `-le`|My mom and I are eating _(lit. I am eating with my mom)_.|
+|**Öğrencilerimle konuşuyorum.**|`öğrencilerim` + `-le`|I am talking with my students.|
+|**Kardeşimle sinemaya gidiyoruz.** _(Expansion)_|`kardeşim` + `-le`|My sibling and I are going to the cinema.|
+
+## 4. Kelime Farkları (Vocabulary Distinctions)
+
+These pairs look similar in daily routine contexts, but mark different physical actions:
+
+  
+
+- **Uyanmak (Uyanıyorum)** = **To wake up** (opening your eyes).
+    
+    - _Örnek:_ Saat 07:30'da **uyanıyorum**, ama yatakta kalıyorum. _(I wake up at 7:30, but I stay in bed.)_
+        
+- **Kalkmak (Kalkıyorum)** = **To get up** (getting out of bed / standing up).
+    
+    - _Örnek:_ Saat 08:00'de yataktan **kalkıyorum**. _(I get up from bed at 8:00.)_
+        
+- **Yatmak (Yatıyorum)** = **To go to bed / lie down**.
+    
+    - _Örnek:_ Gece saat 11'de **yatıyorum**. _(I go to bed at 11 at night.)_
+        
+- **Uyumak (Uyuyorum)** = **To sleep**.
+    
+    - _Örnek:_ Gece saat 11:30'da **uyuyorum**. _(I fall asleep / sleep at 11:30 at night.)_
+        
+
+## 5. Bağlaçlar (Conjunctions)
+
+| **Conjunction**      | **Meaning** | **Usage & Example**                                                                                                                                                                                                                                                                                                                                                                   |
+| -------------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ve**               | and         | Connects two similar actions or nouns.<br><br>  <br>  <br><br>_Örnek:_ Kahvaltı yapıyorum **ve** kahve içiyorum. _(I have breakfast **and** drink coffee.)_                                                                                                                                                                                                                           |
+| **ama**              | but         | Introduces contrast.<br><br>  <br>  <br><br>_Örnek:_ Türkçe öğreniyorum **ama** biraz zor. _(I am learning Turkish, **but** it is a bit difficult.)_                                                                                                                                                                                                                                  |
+| **ya da** / **veya** | or          | Presents alternatives (`ya da` is slightly more common in spoken Turkish; `veya` is slightly more formal, though both are interchangeable).<br><br>  <br>  <br><br>_Örnek:_ Çay **ya da** kahve içiyorum. _(I drink tea **or** coffee.)_<br><br>  <br>  <br><br>_Örnek:_ Hafta sonu sinemaya **veya** tiyatroya gidiyoruz. _(On the weekend we go to the cinema **or** the theater.)_ |
+
+
+---
+
+## Noun Cases: Locative, Dative & Ablative
+
+| Case | Meaning | Suffixes | Examples | English Translation |
+| :--- | :--- | :--- | :--- | :--- |
+| **Lokatif** *(Locative)* | **in, on, at** | `-da`, `-de`, `-ta`, `-te` | **Evde yemek yiyorum.**<br>**Sınıfta ders çalışıyorum.** | I am eating at home.<br>I am studying in the classroom. |
+| **Datif** *(Dative)* | **to** | `-a`, `-e`, `-ya`, `-ye` | **Eve gidiyorum.**<br>**İnternete giriyorum.**<br>**Arabaya biniyorum.** (`araba-ya`) | I am going home.<br>I am going on the internet.<br>I am getting in the car. |
+| **Ablatif** *(Ablative)* | **from** | `-dan`, `-den`, `-tan`, `-ten` | **Sınıftan çıkıyorum.** (`sınıf-tan`)<br>**Taksiden iniyorum.** (`taksi-den`) | I am leaving the classroom.<br>I am getting out of the taxi. |
+
+---
+
+## Visual Example: The Park Diagram
+
+The board illustrates the difference between the three cases using a circle representing a **park**:
+
+```text
+   Ali  ------>  (   Park: Rüya   )  ------>  Ahmet
+ (to park)          (in park)               (from park)
+```
+
+| Turkish                    | Breakdown               | Direction / Location            | English Translation                 |
+| :------------------------- | :---------------------- | :------------------------------ | :---------------------------------- |
+| **Ali parka yürüyor.**     | `park-a` *(Dative)*     | Arrow going **into** the park   | Ali is walking **to** the park.     |
+| **Rüya parkta yürüyor.**   | `park-ta` *(Locative)*  | Standing **inside** the park    | Rüya is walking **in** the park.    |
+| **Ahmet parktan yürüyor.** | `park-tan` *(Ablative)* | Arrow going **out of** the park | Ahmet is walking **from** the park. |
